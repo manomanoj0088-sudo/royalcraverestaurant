@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Royal Crave Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600;1,700&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP TOAST -->
+<div id="topToast" role="alert">
+  <div class="t-icon">🎉</div>
+  <span class="t-text">Item added!</span>
+  <button class="t-close" onclick="document.getElementById('topToast').classList.remove('show')">✕</button>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════
+     NAVIGATION
+     ════════════════════════════════════════════════════════════ -->
+<nav>
+  <div class="logo">
+    <div class="logo-badge">🍽️</div>
+    <div class="logo-text">
+      <h1>Royal Crave Restaurant</h1>
+      <p>Crave! Create! Celebrate!</p>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a class="nav-link ghost" href="index.html">Home</a>
+    <a class="nav-link ghost" href="index.html#menu">Menu</a>
+    <a class="nav-link ghost" href="about.html" style="border-color:var(--gold);color:var(--gold)">About</a>
+    <div class="cart-btn-wrap">
+      <button class="nav-link ghost" onclick="alert('Go to Home page to order!')">🛒 Cart</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════════════════════
+     ABOUT HERO BANNER
+     ════════════════════════════════════════════════════════════ -->
+<section class="about-hero">
+  <div class="about-breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <span>About Us</span>
+  </div>
+  <h1>About <em>Royal Crave</em></h1>
+  <p>We believe great food brings people together. Since 2015, we've been crafting authentic Indian flavors with a modern touch — one bite at a time.</p>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     FEATURES STRIP
+     ════════════════════════════════════════════════════════════ -->
+<section class="features-strip">
+  <div class="features-grid">
+    <div class="feat-card">
+      <div class="feat-icon-circle">🚚</div>
+      <div class="feat-text">
+        <h4>Free Delivery</h4>
+        <p>Free delivery for orders above ₹500</p>
+      </div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon-circle">💳</div>
+      <div class="feat-text">
+        <h4>Flexible Payment</h4>
+        <p>Multiple secure payment options</p>
+      </div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon-circle">🎧</div>
+      <div class="feat-text">
+        <h4>24×7 Support</h4>
+        <p>We support online all days</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     OUR STORY
+     ════════════════════════════════════════════════════════════ -->
+<section style="background:var(--white);padding:72px 5%;">
+  <div class="about-story" style="padding:0;max-width:1100px;margin:0 auto;">
+    <div class="about-story-img">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Restaurant interior">
+      <div class="story-badge">
+        <div class="sb-num">10+</div>
+        <div class="sb-lbl">Years of Taste</div>
+      </div>
+    </div>
+    <div class="about-story-txt">
+      <span class="section-eyebrow">Our Story</span>
+      <h2>Born from a <em>Passion</em> for Authentic Flavours</h2>
+      <p>Royal Crave was founded in 2015 in the heart of Tamil Nadu by Chef venkat Bhat, who wanted to bring the rich tapestry of Indian cuisine to every doorstep. What started as a small cloud kitchen with just 5 dishes has grown into a beloved restaurant serving over 140 dishes across 4 categories.</p>
+      <p>Every recipe at Royal Crave is a love letter to the spice routes of India — carefully tested, refined, and served with warmth. We source our spices directly from farmers in Kerala and Rajasthan, ensuring every bite carries the authentic essence of the land.</p>
+      <p>Our team of 50 chefs, 40+ delivery partners, and a passionate back-end crew work tirelessly every day to make sure your meal arrives hot, fresh, and full of love.</p>
+      <div style="display:flex;gap:16px;margin-top:24px;flex-wrap:wrap;">
+        <a href="index.html#menu" style="padding:12px 28px;background:linear-gradient(135deg,var(--gold),var(--gold-dk));color:#fff;border-radius:999px;font-size:.88rem;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(201,150,58,.38);">View Our Menu →</a>
+        <a href="#contact" style="padding:12px 28px;border:2px solid var(--gold);color:var(--gold);border-radius:999px;font-size:.88rem;font-weight:700;text-decoration:none;">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     STATS ROW
+     ════════════════════════════════════════════════════════════ -->
+<section style="padding:56px 5%;background:var(--ivory-dk);">
+  <div class="about-stats" style="padding:0;">
+    <div class="stat-card">
+      <div class="stat-icon">😋</div>
+      <div class="stat-num">250<em>K+</em></div>
+      <div class="stat-lbl">Happy Customers</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">🍽️</div>
+      <div class="stat-num">140<em>+</em></div>
+      <div class="stat-lbl">Menu Items</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">👨‍🍳</div>
+      <div class="stat-num">50<em>+</em></div>
+      <div class="stat-lbl">Expert Chefs</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">⭐</div>
+      <div class="stat-num">4.<em>8</em></div>
+      <div class="stat-lbl">Average Rating</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     OUR VALUES
+     ════════════════════════════════════════════════════════════ -->
+<section class="about-values">
+  <span class="section-eyebrow">What We Stand For</span>
+  <h2 class="section-title">Our Core <em>Values</em></h2>
+  <div class="section-rule"></div>
+  <div class="values-grid">
+    <div class="value-card">
+      <div class="value-icon">🌿</div>
+      <h4>Fresh Ingredients</h4>
+      <p>We source fresh vegetables, meats, and spices every single day. No frozen shortcuts — ever.</p>
+    </div>
+    <div class="value-card">
+      <div class="value-icon">🤝</div>
+      <h4>Farmer First</h4>
+      <p>We directly partner with local farmers from Kerala, Rajasthan, and Tamil Nadu to get the best produce.</p>
+    </div>
+    <div class="value-card">
+      <div class="value-icon">🕒</div>
+      <h4>On-Time Delivery</h4>
+      <p>Your food deserves to arrive hot and fresh. We promise delivery within 45 minutes or your next order is free.</p>
+    </div>
+    <div class="value-card">
+      <div class="value-icon">🧪</div>
+      <h4>Tested Recipes</h4>
+      <p>Every dish goes through at least 10 rounds of testing before it earns a spot on our menu.</p>
+    </div>
+    <div class="value-card">
+      <div class="value-icon">♻️</div>
+      <h4>Eco Packaging</h4>
+      <p>All our packaging is 100% biodegradable. We care about your food and our planet equally.</p>
+    </div>
+    <div class="value-card">
+      <div class="value-icon">❤️</div>
+      <h4>Community Love</h4>
+      <p>We donate 2% of every order to local food banks and hunger relief programs across Tamil Nadu.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     MEET THE TEAM
+     ════════════════════════════════════════════════════════════ -->
+<section class="about-team">
+  <span class="section-eyebrow">Behind the Magic</span>
+  <h2 class="section-title">Meet Our <em>Team</em></h2>
+  <div class="section-rule"></div>
+  <div class="team-grid">
+    <div class="team-card">
+      <div class="team-avatar">👩🏻‍💼</div>
+      <h4>Yuvashree Sadhasivam</h4>
+      <div class="role">CEO & Founder</div>
+      <p>Yuvashree's vision and leadership have been instrumental in scaling Royal Crave from a small kitchen to a beloved brand with a loyal customer base.</p>  
+    </div>
+    
+    <div class="team-card">
+      <div class="team-avatar">👨🏻‍🍳</div>
+      <h4>venkat Bhat</h4>
+      <div class="role">Head Chef </div>
+      <p>With 20+ years of culinary experience, venkat brings the authentic taste of South India to every dish.</p>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar">👨‍💼</div>
+      <h4>Shankar</h4>
+      <div class="role">Operations Manager</div>
+      <p>Shankar ensures every order goes out on time, every day. His dedication keeps Royal Crave running smoothly.</p>
+    </div>
+     <div class="team-card">
+      <div class="team-avatar">👩‍🔬</div>
+      <h4>Arjun Mehta</h4>
+      <div class="role">Recipe Developer</div>
+      <p>Arjun experiments with traditional recipes to create exciting modern twists that keep customers coming back.</p>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar">👨‍💻</div>
+      <h4>Arun kumar</h4>
+      <div class="role">Tech Lead</div>
+      <p>Arun's expertise in technology has helped us create a seamless online ordering experience for our customers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     CONTACT SECTION
+     ════════════════════════════════════════════════════════════ -->
+<section id="contact" style="padding:72px 5%;background:var(--white);text-align:center;">
+  <span class="section-eyebrow">Get In Touch</span>
+  <h2 class="section-title">We'd Love to <em>Hear</em> From You</h2>
+  <div class="section-rule"></div>
+
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:800px;margin:40px auto 0;">
+    <div class="feat-card" style="flex-direction:column;text-align:center;gap:12px;padding:28px 18px;">
+      <div class="feat-icon-circle">📞</div>
+      <div class="feat-text">
+        <h4>Call Us</h4>
+        <p>+91 962 962 9620</p>
+        <p>Mon – Sun, 9am – 10pm</p>
+      </div>
+    </div>
+    <div class="feat-card" style="flex-direction:column;text-align:center;gap:12px;padding:28px 18px;">
+      <div class="feat-icon-circle">📧</div>
+      <div class="feat-text">
+        <h4>Email Us</h4>
+        <p>royalcrave1722@gmail.com</p>
+        <p>We reply within an hour</p>
+      </div>
+    </div>
+    <div class="feat-card" style="flex-direction:column;text-align:center;gap:12px;padding:28px 18px;">
+      <div class="feat-icon-circle">📍</div>
+      <div class="feat-text">
+      <h4>Visit Us</h4>
+        <p>Vellore</p>
+        <p>Tamil Nadu, India</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     NEWSLETTER
+     ════════════════════════════════════════════════════════════ -->
+<section class="newsletter">
+  <div class="nl-inner">
+    <span class="nl-eyebrow">Our Newsletter</span>
+    <h2 class="nl-title">Subscribe to Our Newsletter to<br>Get <em>Updates</em> on Our Latest Offers</h2>
+    <p class="nl-sub">Get 25% off on your first order just by subscribing to our newsletter</p>
+    <form class="nl-form" onsubmit="subscribeNewsletter(event)">
+      <input id="nlEmail" type="email" placeholder="Enter Email Address" autocomplete="email">
+      <button type="submit" class="nl-btn">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════
+     FOOTER
+     ════════════════════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h2>Royal Crave Restaurant</h2>
+      <p>Delicious food, fast delivery, and the best dining experience at your home.</p>
+      <div class="social-row">
+        <a class="social-btn" href="#">🌐</a>
+        <a class="social-btn" href="#">📸</a>
+        <a class="social-btn" href="#">📘</a>
+        <a class="social-btn" href="#">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Branches</h4>
+      <ul>
+        <li><a href="https://www.google.com/maps?sca_esv=47a692f9cc7f771d&output=search&q=vellore&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3izczKHhF2wgz0AoHZ2f_yJ4zQ_V75tA8EUhOa7p9-hL6zzza4sYahHtNQ4sXQxDpDq6GxPClap7gdTp03oU54jDj3uTHcpZ3TML_7qIiF_816UcWVREpwhaoUa35fyPySVXw_goxQZ1r9YR-7jgG5ZHbqTodnhYNG6AmDqA3TNVJkf2tA&entry=mc&ved=1t:200715&ictx=111">Vellore</a></li>
+        <li><a href="https://www.google.com/maps/place/Coimbatore,+Tamil+Nadu/@11.0141263,76.8848334,12z/data=!3m1!4b1!4m6!3m5!1s0x3ba859af2f971cb5:0x2fc1c81e183ed282!8m2!3d10.9973691!4d76.9588876!16zL20vMDE5ZmM0?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D">Coimbatore</a></li>
+        <li><a href="https://www.google.com/maps/place/Bengaluru,+Karnataka/@12.9542802,77.4661281,11z/data=!3m1!4b1!4m6!3m5!1s0x3bae1670c9b44e6d:0xf8dfc3e8517e4fe0!8m2!3d12.9628669!4d77.577509!16zL20vMDljMTc?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D">Bangalore</a></li>
+        <li><a href="https://www.google.com/maps/place/Hyderabad,+Telangana/@17.4126086,78.2432345,11z/data=!3m1!4b1!4m6!3m5!1s0x3bcb99daeaebd2c7:0xae93b78392bafbc2!8m2!3d17.406498!4d78.4772439!16zL20vMDljNnc?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D">Hyderabad</a></li>
+        <li><a href="https://www.google.com/maps/place/Vijayawada,+Andhra+Pradesh/@16.5164167,80.5958292,13z/data=!3m1!4b1!4m6!3m5!1s0x3a35eff9482d944b:0x939b7e84ab4a0265!8m2!3d16.5061743!4d80.6480153!16zL20vMDM4NWs3?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D">Vijayawada</a></li>
+      </ul> 
+    </div>
+
+    <div class="footer-col">
+      <h4>Our Information</h4>
+      <ul>
+        <li><a href="privacypolicy.html">Privacy Policy</a></li>
+        <li><a href="userterms.html">User Terms</a></li>
+        <li><a href="returnpolicy.html">Return Policy</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <div class="contact-item"><div class="ci-icon">📞</div><span>+91 962 962 9620</span></div>
+      <div class="contact-item"><div class="ci-icon">📧</div><span>royalcrave1722@gmail.com</span></div>
+      <div class="contact-item"><div class="ci-icon">📍</div><span>Tamilnadu, India</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2015 <strong style="color:rgba(255,255,255,.7)">Royal Crave Restaurant</strong>. All rights reserved.</span>
+    <div class="footer-bottom-links">
+      <a href="privacypolicy.html">Privacy Policy</a>
+      <a href="userterms.html">Terms of Service</a>
+      <a href="https://www.google.com/maps?sca_esv=47a692f9cc7f771d&output=search&q=vellore&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3izczKHhF2wgz0AoHZ2f_yJ4zQ_V75tA8EUhOa7p9-hL6zzza4sYahHtNQ4sXQxDpDq6GxPClap7gdTp03oU54jDj3uTHcpZ3TML_7qIiF_816UcWVREpwhaoUa35fyPySVXw_goxQZ1r9YR-7jgG5ZHbqTodnhYNG6AmDqA3TNVJkf2tA&entry=mc&ved=1t:200715&ictx=111">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
